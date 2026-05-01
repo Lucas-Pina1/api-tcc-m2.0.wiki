@@ -10,7 +10,7 @@ O problema que o projeto resolve é a organização básica do fluxo financeiro 
 - lançamentos financeiros do próprio usuário
 - administração de contas
 
-Os requisitos funcionais e regras de negócio estão documentados principalmente em [docs/requirements.md](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/docs/requirements.md) e [docs/user-stories.md](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/docs/user-stories.md).
+Os requisitos funcionais e regras de negócio estão documentados principalmente em docs/requirements.md e docs/user-stories.md
 
 ## 🏗️ Arquitetura do Projeto
 
@@ -168,7 +168,7 @@ Comportamento observado no código:
 - `JWT_SECRET` fallback: `default_fallback_secret`
 - `JWT_EXPIRES_IN` fallback: `1h`
 
-Esses fallbacks vêm de [src/config/auth.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/src/config/auth.js).
+Esses fallbacks vêm de src/config/auth.js
 
 ### Execução
 
@@ -197,7 +197,7 @@ Como a aplicação usa persistência em memória, existe um administrador padrã
 - e-mail: `admin@fincontrol.local`
 - senha: `admin123`
 
-Essa conta é semeada em [src/models/userModel.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/src/models/userModel.js).
+Essa conta é semeada em src/models/userModel.js
 
 ## 🔐 Autenticação e Segurança
 
@@ -335,11 +335,11 @@ Erro:
 
 ### Onde está o arquivo
 
-A definição base OpenAPI está em [docs/swagger.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/docs/swagger.js), e os endpoints são enriquecidos pelas anotações JSDoc presentes em:
+A definição base OpenAPI está em docs/swagger.js e os endpoints são enriquecidos pelas anotações JSDoc presentes em:
 
-- [src/routes/authRoutes.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/src/routes/authRoutes.js)
-- [src/routes/transactionRoutes.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/src/routes/transactionRoutes.js)
-- [src/routes/adminRoutes.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/src/routes/adminRoutes.js)
+- src/routes/authRoutes.js
+- src/routes/transactionRoutes.js
+- src/routes/adminRoutes.js
 
 ### Como acessar
 
@@ -369,8 +369,6 @@ Observação importante: o repositório fornece a configuração Swagger e a int
 
 ### Estratégia de testes
 
-Segundo [docs/tests/estrategia-de-testes.md](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/docs/tests/estrategia-de-testes.md), o projeto adota abordagem híbrida:
-
 - testes automatizados de API como base principal
 - testes manuais exploratórios pontuais
 
@@ -383,8 +381,8 @@ Ferramentas utilizadas:
 
 Configuração principal:
 
-- [tests/.mocharc.yml](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/tests/.mocharc.yml)
-- [tests/setup.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/tests/setup.js)
+- tests/.mocharc.yml
+- tests/setup.js
 
 ### Estrutura de testes
 
@@ -425,8 +423,8 @@ Executado neste ambiente:
 
 Relatórios disponíveis:
 
-- [reports/fincontrol-flow-test-report.html](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/reports/fincontrol-flow-test-report.html)
-- [reports/fincontrol-flow-test-report.json](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/reports/fincontrol-flow-test-report.json)
+- reports/fincontrol-flow-test-report.html
+- reports/fincontrol-flow-test-report.json
 
 ## 📊 Relatórios
 
@@ -434,16 +432,16 @@ Relatórios disponíveis:
 
 O projeto gera relatórios Mochawesome em `reports/`:
 
-- HTML: [reports/fincontrol-flow-test-report.html](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/reports/fincontrol-flow-test-report.html)
-- JSON: [reports/fincontrol-flow-test-report.json](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/reports/fincontrol-flow-test-report.json)
+- HTML: reports/fincontrol-flow-test-report.html
+- JSON: reports/fincontrol-flow-test-report.json
 
 ### Relatórios de performance
 
-Os cenários de performance estão descritos em [docs/tests/performance-k6.md](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/docs/tests/performance-k6.md) e implementados em:
+Os cenários de performance estão descritos em docs/tests/performance-k6.md e implementados em:
 
-- [tests/performance/smoke.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/tests/performance/smoke.js)
-- [tests/performance/login-load.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/tests/performance/login-load.js)
-- [tests/performance/statement-load.js](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/tests/performance/statement-load.js)
+- tests/performance/smoke.js
+- tests/performance/login-load.js
+- tests/performance/statement-load.js
 
 Scripts disponíveis:
 
@@ -456,7 +454,7 @@ Scripts disponíveis:
 
 Relatório encontrado no repositório:
 
-- [reports/perf-login-report.html](/D:/Users/lucas/Cursos/M2_julio_de_lima/Projetos/FinControl%20Flow-tcc-m2.0/reports/perf-login-report.html)
+- reports/perf-login-report.html
 
 Thresholds documentados:
 
